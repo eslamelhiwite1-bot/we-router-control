@@ -49,4 +49,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "Add Android project source" || echo "nothing to commit"
-          git push
+          git push origin HEAD:main
